@@ -35,7 +35,6 @@ const AppConfig = (function () {
   };
 })();
 
-// ===== Kode pengujian (jangan diubah) =====
 console.log("Sebelum getInstance, jumlah akses:", AppConfig.getJumlahAkses());
 const a = AppConfig.getInstance();
 const b = AppConfig.getInstance();
