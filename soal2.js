@@ -33,7 +33,6 @@ const pubsub = (function () {
   };
 })();
 
-// ===== Kode pengujian (jangan diubah) =====
 const tAni = pubsub.subscribe("olahraga", (t, d) => console.log(`Ani menerima [${t}]: ${d}`));
 const tBudi = pubsub.subscribe("olahraga", (t, d) => console.log(`Budi menerima [${t}]: ${d}`));
 const tCitra = pubsub.subscribe("teknologi", (t, d) => console.log(`Citra menerima [${t}]: ${d}`));
