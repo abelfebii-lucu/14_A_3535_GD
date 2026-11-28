@@ -34,7 +34,7 @@ class NotifikasiFactory {
   }
 }
 
-// ===== Kode pengujian (jangan diubah) =====
+// ===== Kode pengujian (jangan diubah) ======
 const factory = new NotifikasiFactory();
 ["email", " SMS ", "Push"].forEach((j) =>
   factory.buat(j).kirim("andi", "Tagihan Anda jatuh tempo besok")
